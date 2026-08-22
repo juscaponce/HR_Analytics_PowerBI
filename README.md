@@ -42,6 +42,9 @@
       Diseño: Aplicación de una paleta de colores corporativa, uso de contenedores para generar una jerarquía visual clara.
       
       Modelo de Datos: Integración con la vista de SQL, formateo numérico de moneda local (S/) y configuración de segmentadores dinámicos por Departamento y Viaje de Negocios.
+## Fuente de datos
+Los datos utilizados en este proyecto provienen del dataset público de **IBM HR Analytics Employee Attrition & Performance**, alojado en la plataforma **Kaggle**:
+https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
 
 ## 🛠️ Herramientas y Tecnologías
 <p align="left">
