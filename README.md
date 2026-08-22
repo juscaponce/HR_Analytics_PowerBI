@@ -26,7 +26,7 @@
     Métrica Demográfica: El segmento joven (18 a 29 años) es el grupo con mayor índice de movilidad laboral voluntaria.
 
 
-🛠️ Arquitectura de la Solución y Tecnologías
+🛠️ Arquitectura de la Solución 
 1. Base de Datos & SQL (PostgreSQL)
    
       Staging Layer: Creación del esquema stg_hr_data e ingestión masiva vía comando COPY.
@@ -42,3 +42,17 @@
       Diseño: Aplicación de una paleta de colores corporativa, uso de contenedores para generar una jerarquía visual clara.
       
       Modelo de Datos: Integración con la vista de SQL, formateo numérico de moneda local (S/) y configuración de segmentadores dinámicos por Departamento y Viaje de Negocios.
+
+TECNOLOGÍAS
+## 🛠️ Herramientas y Tecnologías
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="50" height="50"/>
+  &nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="50" height="50"/>
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/512/microsoft-excel-2019.png" alt="Excel" width="50" height="50"/>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="50" height="50"/>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="50" height="50"/>
+</p>
